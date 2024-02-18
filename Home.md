@@ -7,4 +7,8 @@ The [ArgoCD repository](https://github.com/argoproj/argo-cd.git) is highly activ
 # **Evaluation**
 Although the codes are clear and understandable, the documentation of the project is not sufficient. First of all, there were no wiki page. Secondly, README file is a bit short. It is redirecting users to the argocd documentation page. However, it may include the installation steps at least. Furthermore, the Blogs & Presentations section is a bit crowded. They may categorize these links. On the other hand, the community section in the README is useful. In the figure below, you can find the README sections that are discussed.
 
+***
+
+***
+
 <img width="981" alt="argocd-readme" src="https://github.com/ovuncertunc/argo-cd-repo/assets/41786058/45323655-8257-47b7-9f1f-88190290acc3">
