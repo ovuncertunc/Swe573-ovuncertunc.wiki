@@ -49,7 +49,7 @@ Are there any existing platforms or tools that your community members use for sp
 13. Are there any specific accessibility standards or guidelines that the website must adhere to in order to accommodate users with disabilities?
 14. Are there specific choices for supported languages of the platform? 
 
-NON-FUNCTIONAL: PERFORMANCE
+**NON-FUNCTIONAL: PERFORMANCE**
 
 15. How important is reliability and uptime for the website, and what measures should be in place to minimize downtime and ensure continuous availability?
 16. Are there any specific performance metrics or benchmarks that the platform must meet?
