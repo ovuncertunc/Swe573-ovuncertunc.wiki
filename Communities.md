@@ -46,10 +46,10 @@
 **NON-FUNCTIONAL: DESIGN**
 
 13. Are there any restrictions in terms of design of the platform?
-14. Are there any specific accessibility standards or guidelines that the website must adhere to in order to accommodate users with disabilities?
+14. Are there any specific accessibility standards or guidelines that the platform must obey in order to accommodate users with disabilities?
 15. Are there specific choices for supported languages of the platform? 
 
 **NON-FUNCTIONAL: PERFORMANCE**
 
-16. How important is reliability and uptime for the website, and what measures should be in place to minimize downtime and ensure continuous availability?
+16. How important is reliability and uptime for the platform, and what measures should be in place to minimize downtime and ensure continuous availability?
 17. Are there any specific performance metrics or benchmarks that the platform must meet?
