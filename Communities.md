@@ -21,3 +21,8 @@
 **USA Visa Application Group** is a Telegram group created for sharing experiencing in terms of USA Visa application to Turkey Embassy. People can communicate in that group directly. 
 
 **Deficiencies:** There is no categorical search inside Telegram groups which would have been beneficial for eliminating duplicate questions inside the group.frequently asked questions 
+
+***
+
+## Requirement Elicitation Questions
+1. 
