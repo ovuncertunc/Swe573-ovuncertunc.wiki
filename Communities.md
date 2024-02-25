@@ -1,6 +1,6 @@
 ## Examples of Communities
 
-**1. Art **
+**1. Art**
 ***
 **Ukulele İstanbul** is a community getting together and playing ukulele in public spaces. Also, the group administrator gives private lessons. The community uses Instagram to share the meeting date and location. The options to communicate between members are direct messages and making comments under posts.
 
