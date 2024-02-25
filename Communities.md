@@ -29,27 +29,27 @@
 **GENERAL & FUNCTIONAL REQUIREMENTS** 
 1. Can you provide examples of any successful initiatives or activities within your community that could be replicated or enhanced through a dedicated platform?
 2. What are the primary methods currently utilized for communication and coordination among community members?
-Are there any existing platforms or tools that your community members use for specific needs (e.g., scheduling, sharing resources, organizing events)?
-3. How do community members currently share resources, tips, or recommendations with each other beyond event coordination?
-4. What are the limitations or challenges faced by community members in their current communication methods?
-5. Can you describe any specific features or functionalities that would greatly enhance communication and interaction within your community?
-6. What are the long-term goals or aspirations for your community, and how do you envision a platform supporting those objectives?
+3. Are there any existing platforms or tools that your community members use for specific needs (e.g., scheduling, sharing resources, organizing events)?
+4. How do community members currently share resources, tips, or recommendations with each other beyond event coordination?
+5. What are the limitations or challenges faced by community members in their current communication methods?
+6. Can you describe any specific features or functionalities that would greatly enhance communication and interaction within your community?
+7. What are the long-term goals or aspirations for your community, and how do you envision a platform supporting those objectives?
 
 **NON-FUNCTIONAL: SECURITY**
 
-7. Are there any specific security or privacy concerns that should be addressed in the design of the platform, considering the sensitive nature of community interactions?
-8. How do community members currently handle administrative tasks such as managing memberships, moderating discussions, or resolving conflicts?
-9. Are there any regulatory or compliance standards that the website must adhere to?
-10. What are the requirements for logging and monitoring, including tracking user activities, system errors, and performance metrics for analysis and troubleshooting?
-11. Is there a need to have any confirmation steps for user activities before publishing on public spaces to prevent fraud, abuse, discriminative activities, etc?
+8. Are there any specific security or privacy concerns that should be addressed in the design of the platform, considering the sensitive nature of community interactions?
+9. How do community members currently handle administrative tasks such as managing memberships, moderating discussions, or resolving conflicts?
+10. Are there any regulatory or compliance standards that the website must adhere to?
+11. What are the requirements for logging and monitoring, including tracking user activities, system errors, and performance metrics for analysis and troubleshooting?
+12. Is there a need to have any confirmation steps for user activities before publishing on public spaces to prevent fraud, abuse, discriminative activities, etc?
 
 **NON-FUNCTIONAL: DESIGN**
 
-12. Are there any restrictions in terms of design of the platform?
-13. Are there any specific accessibility standards or guidelines that the website must adhere to in order to accommodate users with disabilities?
-14. Are there specific choices for supported languages of the platform? 
+13. Are there any restrictions in terms of design of the platform?
+14. Are there any specific accessibility standards or guidelines that the website must adhere to in order to accommodate users with disabilities?
+15. Are there specific choices for supported languages of the platform? 
 
 **NON-FUNCTIONAL: PERFORMANCE**
 
-15. How important is reliability and uptime for the website, and what measures should be in place to minimize downtime and ensure continuous availability?
-16. Are there any specific performance metrics or benchmarks that the platform must meet?
+16. How important is reliability and uptime for the website, and what measures should be in place to minimize downtime and ensure continuous availability?
+17. Are there any specific performance metrics or benchmarks that the platform must meet?
