@@ -1,10 +1,11 @@
 ### Authentication & User Types
 1. The system shall provide user registration based on
-   > 1.1. Valid email address
-   1.2. Strong password with at least 12 characters including at least 1 special character (*.-!@?).
+* 1.1. Valid email address
+* 1.2. Strong password with at least 12 characters including at least 1 special character (*.-!@?).
+
 2. The users shall access the system via valid email address and valid password.
 3. When a user forgets their password, the system shall provide password recovery.
-   3.1. The system shall send a recovery email to the registered email address of the user. 
+* 3.1. The system shall send a recovery email to the registered email address of the user. 
 
 
 ### Community and Template Creation
