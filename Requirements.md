@@ -1,6 +1,6 @@
 ### Authentication & User Types
 1. The system shall provide user registration based on
-__1.1. Valid email address
+_1.1. Valid email address_
 __1.2. Strong password with at least 12 characters including at least 1 special character (*.-!@?).
 
 2. The users shall access the system via valid email address and valid password.
