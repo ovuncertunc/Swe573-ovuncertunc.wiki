@@ -13,5 +13,8 @@ The following components are developed for the MVP:
 **6. Post:** Users can post contents with default template
 
 
-About the project evolution:
+***
+
+**About the project evolution:**
+
 Initially, I hesitated to create issues, thinking it would slow me down. However, I later realized the importance of jotting down tasks on paper to avoid forgetting them. While writing tasks on paper, I thought of creating issues as well. Subsequently, I decided that I could commit my changes to Git as I closed the issues. Afterwards, to better organize my work, as the number of issues grew, I added additional labels like "template", "profile", "join", etc., containing feature details. In the later phases, I will not only develop the app but also improve my project management skills as well. The starting point will be deadlines to the issues and milestones.
